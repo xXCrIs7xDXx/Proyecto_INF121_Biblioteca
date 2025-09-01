@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\bin\Debug\Proyecto_INF121_Biblioteca.exe.config
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\bin\Debug\Proyecto_INF121_Biblioteca.exe
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\bin\Debug\Proyecto_INF121_Biblioteca.pdb
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.exe
+C:\Users\user\Desktop\Proyectos C#\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.pdb
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\bin\Debug\Proyecto_INF121_Biblioteca.exe.config
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\bin\Debug\Proyecto_INF121_Biblioteca.exe
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\bin\Debug\Proyecto_INF121_Biblioteca.pdb
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.exe
+C:\Users\user\Desktop\Proyecto_INF121_Biblioteca\Proyecto_INF121_Biblioteca\obj\Debug\Proyecto_INF121_Biblioteca.pdb
